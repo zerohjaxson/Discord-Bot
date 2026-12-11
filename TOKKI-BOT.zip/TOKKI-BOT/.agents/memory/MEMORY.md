@@ -1,0 +1,4 @@
+---
+- [DAVE decrypt API](dave-decrypt.md) — `can_passthrough(uid)` requires user_id; call without args silently kills the whole decrypt path
+- [NixOS libopus loading](nix-opus-loading.md) — ctypes.util.find_library always returns None on NixOS; must query nix store SQLite DB or use absolute path
+- [Guild-scoped Discord data](guild-scoped-discord-data.md) — member roles and profiles must be resolved within the selected guild, never across guilds by user ID alone.
